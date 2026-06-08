@@ -1,5 +1,5 @@
 .gio1{
-    background-image: url(../imagens/image.png);
+    background-image: url(../imagens/image1.png);
     height: 1000px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -22,48 +22,68 @@ h1{
     height: 100vh;
     
 }
-.gio3{
+.china{
+ border: 2px solid #000000;
+border-radius: 10px;
+padding: 50px;
+border-style: dashed;
+width: 250px;
+box-shadow: 0px 0px 10px gray;
+}
+.Grande {
+display: flex;
+gap: 5%;
+}
+                                                .petra{
+                                                    border: 2px solid #000000;
+                                                    border-radius: 10px;
+                                                    padding: 50px;
+                                                    border-style: dashed;
+                                                    width: 250px;
+                                                    box-shadow: 0px 0px 10px gray;
+                                                }
+                                                .petra2 {
+                                                    display: flex;
+                                                    gap: 5%;
+                                                 }
+
+.rio{
     border: 2px solid #000000;
     border-radius: 10px;
-    padding: 15px;
+    padding: 50px;
     border-style: dashed;
     width: 250px;
     box-shadow: 0px 0px 10px gray;
 }
-.gio4{
-    border: 2px solid #000000;
-    border-radius: 10px;
-    padding: 15px;
-    border-style: dashed;
-    width: 250px;
-    box-shadow: 0px 0px 10px gray;
+.rio2 {
+    display: flex;
+     gap: 5%;
 }
 
-.gio5{
+                                                .machu {
+                                                    border: 2px solid #000000;
+                                                    border-radius: 10px;
+                                                    padding: 50px;
+                                                    border-style: dashed;
+                                                    width: 250px;
+                                                    box-shadow: 0px 0px 10px gray;
+                                                }
+                                                .machu2 {
+                                                    display: flex;
+                                                    gap: 5%;
+                                                }
+
+.mexico {
     border: 2px solid #000000;
     border-radius: 10px;
-    padding: 15px;
+    padding: 50px;
     border-style: dashed;
     width: 250px;
     box-shadow: 0px 0px 10px gray;
 }
-
-.gio6{
-    border: 2px solid #000000;
-    border-radius: 10px;
-    padding: 15px;
-    border-style: dashed;
-    width: 250px;
-    box-shadow: 0px 0px 10px gray;
-}
-
-.gio7{
-    border: 2px solid #000000;
-    border-radius: 10px;
-    padding: 15px;
-    border-style: dashed;
-    width: 250px;
-    box-shadow: 0px 0px 10px gray;
+.mexico2 {
+    display: flex;
+    gap: 5%;
 }
 
 .gio8{
@@ -83,3 +103,92 @@ h1{
     box-shadow: 0px 0px 10px gray;
 }
 
+.imagemchina{
+    background-image: url(../imagens/image2.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemchina2{
+    background-image: url(../imagens/image2.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagempetra{
+    background-image: url(../imagens/image3.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagempetra2{
+    background-image: url(../imagens/image3.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemrio{
+    background-image: url(../imagens/image4.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemrio2{
+    background-image: url(../imagens/image4.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemmachu{
+    background-image: url(../imagens/image5.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemmachu2{
+    background-image: url(../imagens/image5.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemmexico{
+    background-image: url(../imagens/image6.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemmexico2{
+    background-image: url(../imagens/image6.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
