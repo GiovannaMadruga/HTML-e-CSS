@@ -32,6 +32,7 @@ h1{
     display: flex;
     justify-content: center;
     align-items: center;
+    
     height: 100vh;
     
 }
@@ -338,7 +339,7 @@ html{
 .imagemroma,
 .imagemroma2,
 .imagemtaj,
-.imagemtaj2,{
+.imagemtaj2{
     transition: all 0.4s ease;
 }
 .imagemchina:hover,
@@ -360,7 +361,7 @@ html{
 }
 
 
-.grande,
+.china2,
 .petra2,
 .rio2,
 .machu2,

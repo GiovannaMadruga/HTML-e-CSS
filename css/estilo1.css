@@ -1,0 +1,157 @@
+.botao-oferta{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background-color:#FFD700;
+    color:#000;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.botao-oferta:hover{
+    background-color:#ffb700;
+    transform:scale(1.08);
+}
+
+
+
+.planos {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+
+    padding: 60px 20px;
+}
+
+
+.card {
+    width: 320px;
+    min-height: 620px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(44, 62, 80, 0.75);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.35);
+
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,0.45);
+}
+
+
+
+.card-topo {
+    color: white;
+
+    padding: 25px;
+
+    flex: 1;
+}
+
+.card-topo h2 {
+    color: white;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 22px;
+}
+
+.card-topo ul {
+    display: block;
+}
+
+.card-topo li {
+    color: #e6e6e6;
+
+    margin-bottom: 14px;
+
+    font-size: 18px;
+}
+.popular {
+    border: 2px solid transparent;
+
+    transition: all 0.3s ease;
+}
+
+.popular:hover {
+    border: 2px solid rgba(255, 255, 12, 0.564);
+
+    box-shadow:
+        0 0 15px rgba(255, 255, 12, 0.5),
+        0 0 30px rgba(255, 255, 12, 0.3),
+        0 25px 50px rgba(0, 0, 0, 0.45);
+
+    transform: translateY(-10px);
+}
+.card-baixo {
+    background: linear-gradient(
+        180deg,
+        #d6000064,
+        #b30000a3
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+.card-baixo h3 {
+    color: white;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+.card-baixo button:hover {
+    transform: scale(1.05);
+
+    background: #ececec;
+}
+
+.botao-oferta {
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background-color:#FFD700;
+    color:#000;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.botao-oferta:hover {
+    background-color:#ffb700;
+    transform:scale(1.08);
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
