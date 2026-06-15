@@ -111,14 +111,19 @@ gap: 5%;
                                                     display: flex;
                                                     gap: 5%;
                                                 }
-.gio9{
+.taj{
     border: 2px solid #000000;
     border-radius: 10px;
-    padding: 15px;
+    padding: 50px;
     border-style: dashed;
     width: 250px;
     box-shadow: 0px 0px 10px gray;
 }
+ .taj2 {
+    display: flex;
+    gap: 5%;
+    }
+
 
 .imagemchina{
     background-image: url(../imagens/image2.png);
@@ -219,8 +224,26 @@ gap: 5%;
     border-radius: 10%;
 }
 
-.imagemmroma2{
+.imagemroma2{
     background-image: url(../imagens/image7.1.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemtaj{
+    background-image: url(../imagens/image8.png);
+    height: 400px;
+    width: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10%;
+}
+
+.imagemtaj2{
+    background-image: url(../imagens/image8.1.png);
     height: 400px;
     width: 600px;
     background-repeat: no-repeat;
@@ -264,8 +287,8 @@ html{
 .rio,
 .machu,
 .mexico,
-.gio8,
-.gio9{
+.roma,
+.taj{
     border: 2px dashed #000;
     border-radius: 20px;
     padding: 25px;
@@ -283,7 +306,7 @@ html{
 .machu:hover,
 .mexico:hover,
 .roma:hover,
-.gio9:hover{
+.taj:hover{
     transform: translateY(-15px) scale(1.05);
 
     box-shadow: 0 15px 30px rgba(0,0,0,0.35);
@@ -297,7 +320,7 @@ html{
 .machu h2,
 .mexico h2,
 .roma h2,
-.gio9 h2{
+.taj h2{
     color: #003366;
     margin-bottom: 15px;
 }
@@ -313,7 +336,9 @@ html{
 .imagemmexico,
 .imagemmexico2,
 .imagemroma,
-.imagemroma2{
+.imagemroma2,
+.imagemtaj,
+.imagemtaj2,{
     transition: all 0.4s ease;
 }
 .imagemchina:hover,
@@ -327,25 +352,21 @@ html{
 .imagemmexico:hover,
 .imagemmexico2:hover,
 .imagemroma:hover,
-.imagemroma2:hover{
+.imagemroma2:hover,
+.imagemtaj:hover,
+.imagemtaj2:hover{
     transform: scale(1.05);
     box-shadow: 0 15px 30px rgba(0,0,0,0.4);
 }
 
-.grande,
-.petra2,
-.rio2,
-.machu2,
-.mexico2{
-    display:flex;
-    gap:5%;
-}
 
 .grande,
 .petra2,
 .rio2,
 .machu2,
-.mexico2{
+.mexico2,
+.roma2,
+.taj2{
     display:flex;
     justify-content:center;
     align-items:center;
@@ -359,7 +380,7 @@ html{
 .rio:hover,
 .machu:hover,
 .mexico:hover,
-.gio8:hover,
-.gio9:hover{
+.roma:hover,
+.taj:hover{
     transform: translateY(-15px) rotate(1deg) scale(1.05);
 }
